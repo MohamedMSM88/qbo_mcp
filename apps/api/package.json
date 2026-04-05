@@ -1,0 +1,13 @@
+{
+    "name":  "qbo-mcp-server",
+    "version":  "0.1.0",
+    "private":  true,
+    "type":  "module",
+    "description":  "Standalone QuickBooks Online MCP server",
+    "scripts":  {
+                    "start":  "node ./src/server.mjs",
+                    "check":  "node --check ./src/token-store.mjs \u0026\u0026 node --check ./src/server.mjs \u0026\u0026 node --check ./src/oauth-local.mjs",
+                    "auth:local":  "node ./src/oauth-local.mjs",
+                    "start:http":  "node ./src/http-bridge.mjs"
+                }
+}
